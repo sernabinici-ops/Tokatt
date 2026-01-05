@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tokat</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: Arial;
+}
+
+img {
+    width: 260px;
+    border-radius: 12px;
+}
+
+.shake {
+    animation: shake 0.25s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-18px); }
+    50% { transform: translateX(18px); }
+    75% { transform: translateX(-18px); }
+    100% { transform: translateX(0); }
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 28px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: crimson;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<img id="foto" src="foto.jpg">
+<button onclick="tokat()">TOKAT AT</button>
+
+<script>
+function tokat() {
+    const foto = document.getElementById("foto");
+    foto.classList.remove("shake");
+    void foto.offsetWidth;
+    foto.classList.add("shake");
+}
+</script>
+
+</body>
+</html>
